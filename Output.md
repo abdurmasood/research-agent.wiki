@@ -1,10 +1,10 @@
 Research results are saved in three formats:
 
-# Markdown (`.md`)
+### Markdown (`.md`)
 
 Human-readable report with citations and bibliography
 
-# JSON (`.json`)
+### JSON (`.json`)
 
 Complete structured data including:
 
@@ -15,6 +15,6 @@ Complete structured data including:
 - Citations
 - Metadata
 
-# HTML (`.html`)
+### HTML (`.html`)
 
 Styled web page version of the report
